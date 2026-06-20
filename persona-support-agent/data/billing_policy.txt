@@ -1,0 +1,47 @@
+BILLING POLICY & DISPUTE RESOLUTION
+=====================================
+
+BILLING CYCLES
+--------------
+Invoices are generated on the 1st of each month for the previous month's usage.
+Payment is due within 14 calendar days of the invoice date.
+
+ACCEPTED PAYMENT METHODS
+-------------------------
+- Credit / Debit Card (Visa, Mastercard, Amex)
+- Bank Transfer (ACH / SEPA)
+- PayPal (Business accounts only)
+
+DUPLICATE CHARGE POLICY
+------------------------
+If a duplicate charge appears on your statement:
+1. Email billing@support.example.com with your account ID and the transaction IDs.
+2. Our billing team will investigate within 2 business days.
+3. Confirmed duplicates are refunded within 5–7 business days to the original payment method.
+
+REFUND POLICY
+-------------
+- Subscription fees are non-refundable after the 7-day grace period.
+- Usage-based charges can be disputed within 30 days of the invoice date.
+- Approved refunds are processed within 5–10 business days.
+
+BILLING DISPUTE RESOLUTION TIMELINE
+-------------------------------------
+| Stage                      | SLA          |
+|----------------------------|--------------|
+| Dispute Received           | Same day     |
+| Initial Review             | 2 business days |
+| Investigation Complete     | 5 business days |
+| Refund Issued (if approved)| 5–10 business days |
+
+UPTIME & SERVICE CREDITS
+-------------------------
+If monthly uptime falls below 99.5%, eligible customers receive a service credit:
+- 99.0%–99.5% uptime → 10% credit of monthly invoice
+- Below 99.0% uptime → 25% credit of monthly invoice
+Credits are applied automatically to the next invoice.
+
+CONTACT
+-------
+For billing enquiries, contact: billing@support.example.com
+Business hours: Monday–Friday, 09:00–18:00 UTC
